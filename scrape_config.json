@@ -5,6 +5,26 @@
   },
   "model_path_template": "/models/{model}/",
   "models": {
+    "alberto-blanco": {
+      "enabled": true,
+      "pages": 7
+    },
+    "jessi-rae": {
+      "enabled": true,
+      "pages": 2
+    },
+    "cherie-deville": {
+      "enabled": true,
+      "pages": 2
+    },
+    "dolly-rud": {
+      "enabled": true,
+      "pages": 2
+    },
+    "serenity-cox": {
+      "enabled": true,
+      "pages": 2
+    },
     "samantha-rone": {
       "enabled": true,
       "pages": 5
